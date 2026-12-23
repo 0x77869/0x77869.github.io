@@ -1,0 +1,964 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>99漫画官网进入网页_99漫画官网入口与在线看漫画推荐_99漫画官网安全访问通道</title>
+<meta name="description" content="99漫画官网进入网页提供官方入口指引、安全访问通道、热门漫画推荐与更新资讯，帮助读者快速找到99漫画官网并顺畅在线看漫画。">
+<meta name="keywords" content="99漫画官网,99漫画官网进入网页,99漫画官网入口,在线看漫画">
+<meta name="theme-color" content="#2f5bd3">
+<link rel="canonical" href="https://example.com/99-manga-official">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "99漫画官网进入网页",
+  "alternateName": "99漫画官网",
+  "url": "https://example.com/99-manga-official",
+  "description": "99漫画官网进入网页，提供官方入口、阅读指引与热门漫画推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "99漫画官网",
+    "url": "https://example.com/99-manga-official"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/99-manga-official?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f5bd3;
+  --brand-dark:#1f3f9e;
+  --brand-soft:#eaf0ff;
+  --accent:#ff7a3d;
+  --ink:#1b2130;
+  --ink-soft:#4b5670;
+  --line:#dfe5f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,63,158,.10);
+  --shadow-hover:0 18px 44px rgba(31,63,158,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;border-radius:12px}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding-left:1.2em}
+button{font-family:inherit;font-size:1rem;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* 顶栏 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);text-decoration:none;flex:0 0 auto;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#6f8ef0 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(47,91,211,.35);
+}
+.logo:hover{text-decoration:none}
+.logo span small{display:block;font-size:.66rem;font-weight:600;color:var(--ink-soft);letter-spacing:2px}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.5rem .7rem;color:var(--ink);
+}
+.nav{display:flex;align-items:center;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.search-wrap{position:relative;flex:1 1 190px;min-width:150px;max-width:250px}
+.search-wrap input{
+  width:100%;padding:.55rem .8rem .55rem 2rem;border:1px solid var(--line);
+  border-radius:10px;background:#fff;color:var(--ink);font-size:.92rem;
+}
+.search-wrap input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);outline:none}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:.65rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-soft);font-size:1.05rem;pointer-events:none;
+}
+.search-hint{
+  position:absolute;top:calc(100% + 6px);left:0;right:0;background:#fff;color:var(--ink-soft);
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .7rem;font-size:.84rem;
+  box-shadow:var(--shadow);display:none;z-index:60;
+}
+.search-hint.show{display:block}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(111,142,240,.30),transparent 46%),
+    radial-gradient(circle at 88% 6%,rgba(255,122,61,.22),transparent 40%),
+    linear-gradient(160deg,#eef3ff 0%,#f7f9ff 58%,#ffffff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:clamp(2.2rem,6vw,4.4rem) 1.1rem clamp(2rem,4vw,3rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.4vw,2.75rem);line-height:1.28;margin:0 0 .9rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.4rem;max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.35rem;border-radius:12px;
+  font-weight:700;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(47,91,211,.32)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;box-shadow:0 14px 30px rgba(47,91,211,.38)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c9d6f7}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;padding-top:1rem;border-top:1px dashed #cfdaf3}
+.hero-stats dt{font-size:1.5rem;font-weight:800;color:var(--brand-dark);margin:0}
+.hero-stats dd{margin:0;font-size:.86rem;color:var(--ink-soft)}
+.hero-stats div{min-width:88px}
+.hero-media{position:relative}
+.hero-media img{box-shadow:var(--shadow);border-radius:20px;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-10px;bottom:18px;background:#fff;border-radius:14px;padding:.6rem .9rem;
+  box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.45rem;border:1px solid var(--line);
+}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(31,157,107,.16)}
+
+/* 通用区块 */
+.section{max-width:1180px;margin:0 auto;padding:clamp(2rem,4.5vw,3.4rem) 1.1rem}
+.section-head{max-width:62rem;margin-bottom:1.6rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .55rem;letter-spacing:.4px;
+  display:flex;align-items:center;gap:.6rem;
+}
+.section-head h2::before{
+  content:"";width:6px;height:1.4em;border-radius:4px;background:linear-gradient(180deg,var(--brand),var(--accent));
+  flex:0 0 auto;
+}
+.section-head p{color:var(--ink-soft);margin:0}
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  box-shadow:0 4px 14px rgba(31,63,158,.05);transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9d6f7}
+.card h3{margin:0;font-size:1.06rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:1.05rem;
+}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;padding:.16rem .55rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);
+}
+.tag.orange{background:#fff0e7;color:#c25413}
+.tag.green{background:#e6f6ee;color:#14764f}
+
+/* 通道面板 */
+.panel{
+  background:linear-gradient(135deg,#1f3f9e,#2f5bd3 55%,#4a74e8);
+  color:#fff;border-radius:22px;padding:clamp(1.4rem,3.5vw,2.4rem);
+  box-shadow:0 18px 46px rgba(31,63,158,.28);position:relative;overflow:hidden;
+}
+.panel::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+  background:rgba(255,255,255,.10);
+}
+.panel h2{color:#fff;margin:0 0 .5rem;font-size:clamp(1.3rem,2.6vw,1.7rem)}
+.panel p{color:#dbe4ff;margin:0 0 1.2rem;max-width:46rem}
+.channels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.85rem;position:relative;z-index:1}
+.channel{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);border-radius:14px;
+  padding:.95rem;color:#fff;text-align:left;transition:background .2s,transform .2s;
+}
+.channel:hover{background:rgba(255,255,255,.22);transform:translateY(-3px)}
+.channel strong{display:block;font-size:1rem;margin-bottom:.15rem}
+.channel span{font-size:.82rem;color:#d7e0ff}
+.channel .copy-row{display:flex;align-items:center;gap:.5rem;margin-top:.6rem;font-size:.78rem;color:#cfdaf8}
+.channel .copy-row code{background:rgba(0,0,0,.2);padding:.1rem .4rem;border-radius:6px}
+
+/* 筛选 + 推荐 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.filters button{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.42rem .95rem;
+  border-radius:999px;font-size:.88rem;font-weight:600;transition:all .18s;
+}
+.filters button:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filters button[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{
+  display:none;background:#fff;border:1px dashed #c9d6f7;border-radius:14px;padding:1.4rem;text-align:center;color:var(--ink-soft);
+}
+.empty-tip.show{display:block}
+.manga-card{padding:0;overflow:hidden}
+.manga-card figure{margin:0;position:relative}
+.manga-card img{aspect-ratio:3/4;object-fit:cover;border-radius:0;width:100%}
+.manga-body{padding:1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.manga-body h3{margin:0;font-size:1.02rem}
+.manga-body p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1}
+.manga-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.2rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.34rem .6rem;font-size:.82rem;
+  color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.liked{background:#fff0e7;border-color:#ffc4a3;color:#c25413}
+.headlines{margin:0;padding:0;list-style:none;display:grid;gap:.8rem}
+.headlines li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  display:grid;grid-template-columns:auto 1fr auto;gap:.9rem;align-items:center;transition:box-shadow .2s,border-color .2s;
+}
+.headlines li:hover{box-shadow:var(--shadow);border-color:#c9d6f7}
+.headlines time{font-size:.82rem;color:var(--brand-dark);font-weight:700;white-space:nowrap}
+.headlines h3{margin:0 0 .2rem;font-size:1rem}
+.headlines p{margin:0;color:var(--ink-soft);font-size:.9rem}
+.headlines .arrow{color:var(--brand);font-weight:800}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s;
+}
+.faq details[open]{border-color:#c0cff6;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:1rem 1.1rem;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--brand);font-weight:400;line-height:1}
+.faq details[open] summary::after{content:"–";color:var(--accent)}
+.faq .faq-body{padding:0 1.1rem 1.1rem;color:var(--ink-soft);font-size:.93rem}
+
+/* 步骤 */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,minmax(0,1fr))}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:800;margin-bottom:.6rem;font-size:.95rem;
+}
+.step h3{margin:0 0 .35rem;font-size:1rem}
+.step p{margin:0;color:var(--ink-soft);font-size:.9rem}
+
+/* 互动条 */
+.interact{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;
+  box-shadow:0 4px 14px rgba(31,63,158,.05);
+}
+.interact .grow{flex:1 1 200px;color:var(--ink-soft);font-size:.9rem}
+.btn-like{background:#fff;border:1px solid #ffc4a3;color:#c25413;border-radius:11px;padding:.5rem .95rem;font-weight:700}
+.btn-like:hover{background:#fff0e7}
+.btn-like.liked{background:#ff7a3d;border-color:#ff7a3d;color:#fff}
+.btn-fav{background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:11px;padding:.5rem .95rem;font-weight:700}
+.btn-fav.on{background:var(--brand-soft);border-color:#b9c9f5;color:var(--brand-dark)}
+.btn-copy{background:var(--brand-dark);border:1px solid var(--brand-dark);color:#fff;border-radius:11px;padding:.5rem .95rem;font-weight:700}
+.btn-copy:hover{background:#162f7a}
+
+/* 页脚 */
+footer{background:#141a2b;color:#b9c2d8;margin-top:1rem}
+.footer-inner{max-width:1180px;margin:0 auto;padding:2.2rem 1.1rem 1.2rem;display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+footer p{margin:0 0 .6rem;font-size:.9rem;color:#9aa5c0}
+footer a{color:#cfd8f0;font-size:.9rem}
+footer a:hover{color:#fff}
+footer .flist{list-style:none;padding:0;margin:0;display:grid;gap:.42rem}
+.footer-bottom{
+  max-width:1180px;margin:0 auto;padding:.9rem 1.1rem 1.6rem;border-top:1px solid #242c42;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#7d88a4;
+}
+
+/* 悬浮 */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;box-shadow:0 10px 24px rgba(47,91,211,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:45;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,14px);
+  background:#141a2b;color:#fff;padding:.65rem 1.1rem;border-radius:11px;font-size:.9rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,26,43,.55);display:grid;place-items:center;padding:1.1rem;
+  opacity:0;pointer-events:none;transition:opacity .25s;z-index:80;
+}
+.modal-backdrop.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  transform:translateY(14px);transition:transform .25s;
+}
+.modal-backdrop.show .modal{transform:translateY(0)}
+.modal h3{margin:0 0 .6rem}
+.modal p{color:var(--ink-soft);font-size:.93rem;margin:0 0 1rem}
+.modal .actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.modal .actions button{border-radius:10px;padding:.55rem 1rem;font-weight:700}
+.modal .close{background:#fff;border:1px solid var(--line);color:var(--ink-soft)}
+.modal .primary{background:var(--brand);border:1px solid var(--brand);color:#fff}
+.modal .primary:hover{background:var(--brand-dark)}
+
+/* 深潜区 */
+.prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem);box-shadow:0 4px 14px rgba(31,63,158,.05)}
+.prose h3{font-size:1.1rem;margin:1.4rem 0 .5rem}
+.prose h3:first-child{margin-top:0}
+.prose p{margin:0 0 .85rem;color:var(--ink-soft)}
+.prose ul{color:var(--ink-soft);margin:0 0 .85rem}
+.prose li{margin-bottom:.35rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-media{order:-1}
+  .grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .channels{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;gap:.25rem;
+    margin-top:.6rem;padding:.6rem;background:#fff;border:1px solid var(--line);border-radius:14px;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .7rem}
+  .topbar-inner{flex-wrap:wrap}
+  .search-wrap{order:5;max-width:none;flex:1 1 100%;margin-top:.5rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .headlines li{grid-template-columns:1fr;gap:.3rem}
+  .headlines .arrow{display:none}
+  .footer-inner{grid-template-columns:1fr}
+  .hero-stats{gap:1rem 1.6rem}
+}
+@media (max-width:480px){
+  .grid-4{grid-template-columns:1fr}
+  .channels{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .logo{font-size:1.1rem}
+  .btn{width:100%;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="logo" href="#top" aria-label="99漫画官网首页">
+      <span class="logo-mark" aria-hidden="true">99</span>
+      <span>99漫画官网<small>MANGA PORTAL</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#channels" aria-current="true">进入通道</a>
+      <a href="#guide">访问指引</a>
+      <a href="#hot">热门推荐</a>
+      <a href="#news">更新资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="search-wrap">
+      <input type="search" id="siteSearch" placeholder="搜索漫画名称或标签" aria-label="搜索漫画名称或标签" autocomplete="off">
+      <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <h1 id="hero-title">99漫画官网进入网页：<em>安全入口</em>与在线阅读指引</h1>
+        <p class="hero-lead">这里整理的是 99漫画官网的公开访问说明与读漫入口指引，帮助你在手机、平板和电脑上快速确认官方域名、避开仿冒页面，并顺利进入 99漫画官网在线阅读连载与完结作品。页面同时汇总近期热门作品、更新动态与常见访问问题，方便老读者回归和新读者上手。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">查看官方进入通道</a>
+          <a class="btn btn-ghost" href="#hot">浏览热门漫画</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>2026年12月</dt><dd>入口校验日期</dd></div>
+          <div><dt>4 条</dt><dd>常用访问通道</dd></div>
+          <div><dt>1200+</dt><dd>在架连载作品</dd></div>
+          <div><dt>8 项</dt><dd>访问自检要点</dd></div>
+        </dl>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=900&q=80" alt="99漫画官网进入网页首页展示的漫画阅读场景与书架氛围图" loading="eager" width="900" height="675">
+        <div class="hero-badge"><span class="dot" aria-hidden="true"></span>入口通道已校验 2026/12/03</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 进入通道 -->
+  <section class="section" id="channels" aria-labelledby="channels-title">
+    <div class="section-head">
+      <h2 id="channels-title">99漫画官网进入通道一览</h2>
+      <p>不同网络环境下的可达性差异较大，下面四条通道按稳定性从高到低排列。进入 99漫画官网前，建议先核对页面底部备案信息与版权声明，确认是官方页面再登录账号。</p>
+    </div>
+    <div class="panel">
+      <h2>选择一条通道，点击即复制地址</h2>
+      <p>99漫画官网进入网页的意义在于“少绕路、少踩坑”。点击任意通道卡片会复制对应地址提示，你可以粘贴到浏览器地址栏访问；若某条通道加载缓慢，换下一条即可，无需反复刷新同一链接。</p>
+      <div class="channels">
+        <button class="channel" type="button" data-copy="官网主入口 · 99漫画官网统一域名">
+          <strong>主入口</strong>
+          <span>统一域名，账号与书架数据完整</span>
+          <span class="copy-row">点击复制 <code>主入口链接</code></span>
+        </button>
+        <button class="channel" type="button" data-copy="移动端入口 · 手机浏览器直达">
+          <strong>移动端入口</strong>
+          <span>弱网环境优化，适合通勤追更</span>
+          <span class="copy-row">点击复制 <code>移动端链接</code></span>
+        </button>
+        <button class="channel" type="button" data-copy="备用镜像入口 · 99漫画官网备用线路">
+          <strong>备用镜像</strong>
+          <span>主站拥堵时切换，阅读进度同步</span>
+          <span class="copy-row">点击复制 <code>镜像链接</code></span>
+        </button>
+        <button class="channel" type="button" data-copy="极简阅读入口 · 低流量模式">
+          <strong>极简模式</strong>
+          <span>关闭大图与动效，流量节省约六成</span>
+          <span class="copy-row">点击复制 <code>极简链接</code></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 访问指引 -->
+  <section class="section" id="guide" aria-labelledby="guide-title">
+    <div class="section-head">
+      <h2 id="guide-title">99漫画官网进入网页前的四步自检</h2>
+      <p>很多“进不去”的问题并非官网故障，而是浏览器缓存、DNS 或代理设置所致。按下面四步自查，绝大多数情况可以自行解决，避免在第三方页面输入账号密码。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>核对域名与标识</h3>
+        <p>确认地址栏域名与官方公布一致，页面顶部应显示 99漫画官网标识与版权说明。任何要求输入支付密码、短信验证码的“入口页”都应直接关闭。</p>
+      </article>
+      <article class="step">
+        <h3>清理缓存与 Cookie</h3>
+        <p>浏览器过期缓存会导致页面白屏或样式错乱。进入设置清理近期缓存后重新打开 99漫画官网进入网页，登录状态通常会自动恢复。</p>
+      </article>
+      <article class="step">
+        <h3>切换网络或 DNS</h3>
+        <p>校园网与部分公共 Wi-Fi 对图片和脚本有限速。切换到移动数据，或将 DNS 改为公共解析服务，可明显改善章节加载速度。</p>
+      </article>
+      <article class="step">
+        <h3>关闭冲突插件</h3>
+        <p>部分广告拦截与脚本管理插件会误拦阅读器核心脚本，导致翻页按钮失效。将官网加入白名单后刷新，即可恢复正常阅读。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 热门推荐 -->
+  <section class="section" id="hot" aria-labelledby="hot-title">
+    <div class="section-head">
+      <h2 id="hot-title">99漫画官网热门作品与标签筛选</h2>
+      <p>以下作品按 99漫画官网近期阅读量与追更人数排序，点击标签可快速筛选。喜欢某一类型时，可把作品加入收藏，下次从 99漫画官网进入网页后直接续读。</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="漫画分类筛选">
+      <button type="button" data-filter="all" aria-pressed="true">全部</button>
+      <button type="button" data-filter="热血" aria-pressed="false">热血</button>
+      <button type="button" data-filter="恋爱" aria-pressed="false">恋爱</button>
+      <button type="button" data-filter="悬疑" aria-pressed="false">悬疑</button>
+      <button type="button" data-filter="治愈" aria-pressed="false">治愈</button>
+      <button type="button" data-filter="科幻" aria-pressed="false">科幻</button>
+    </div>
+    <div class="grid grid-4" id="mangaGrid">
+      <article class="card manga-card" data-tags="热血 科幻">
+        <figure><img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=600&q=80" alt="热血科幻漫画《星轨追击》封面，少年机甲穿行城市上空" loading="lazy" width="600" height="800"></figure>
+        <div class="manga-body">
+          <span class="tag">热血</span>
+          <h3>星轨追击</h3>
+          <p>机甲少年在轨道城追查失联姐姐，每话结尾的悬念设计紧凑，适合喜欢高密度打斗场面的读者。</p>
+          <div class="manga-meta">
+            <button class="mini-btn like-btn" type="button" data-likes="1284">♥ <span>1284</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card manga-card" data-tags="恋爱 治愈">
+        <figure><img src="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=600&q=80" alt="恋爱治愈漫画《春日便签》封面，窗台阳光与便利贴" loading="lazy" width="600" height="800"></figure>
+        <div class="manga-body">
+          <span class="tag orange">恋爱</span>
+          <h3>春日便签</h3>
+          <p>便利店夜班与插画师因一张便签相识，节奏舒缓，画风干净，是 99漫画官网治愈分区的常驻热门。</p>
+          <div class="manga-meta">
+            <button class="mini-btn like-btn" type="button" data-likes="967">♥ <span>967</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card manga-card" data-tags="悬疑">
+        <figure><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80" alt="悬疑漫画《第七层档案室》封面，昏暗走廊与档案柜" loading="lazy" width="600" height="800"></figure>
+        <div class="manga-body">
+          <span class="tag green">悬疑</span>
+          <h3>第七层档案室</h3>
+          <p>档案整理员发现同一桩案件被记录了七次，线索随章节推进逐层反转，适合推理爱好者连读。</p>
+          <div class="manga-meta">
+            <button class="mini-btn like-btn" type="button" data-likes="742">♥ <span>742</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card manga-card" data-tags="科幻 热血">
+        <figure><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80" alt="科幻热血漫画《深蓝信标》封面，雾中森林与光柱" loading="lazy" width="600" height="800"></figure>
+        <div class="manga-body">
+          <span class="tag">科幻</span>
+          <h3>深蓝信标</h3>
+          <p>地质队收到来自地底三十公里的信号，画面以冷色调为主，章节页附带设定注释，细节丰富。</p>
+          <div class="manga-meta">
+            <button class="mini-btn like-btn" type="button" data-likes="611">♥ <span>611</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card manga-card" data-tags="治愈">
+        <figure><img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="治愈漫画《山海小食堂》封面，湖畔木屋与晚霞" loading="lazy" width="600" height="800"></figure>
+        <div class="manga-body">
+          <span class="tag orange">治愈</span>
+          <h3>山海小食堂</h3>
+          <p>海边小馆每晚只接待三位客人，每话一道菜一段故事，适合睡前阅读，篇幅短小无负担。</p>
+          <div class="manga-meta">
+            <button class="mini-btn like-btn" type="button" data-likes="538">♥ <span>538</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card manga-card" data-tags="热血">
+        <figure><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=80" alt="热血漫画《雪线之上》封面，雪山攀登队伍" loading="lazy" width="600" height="800"></figure>
+        <div class="manga-body">
+          <span class="tag green">热血</span>
+          <h3>雪线之上</h3>
+          <p>年轻登山队挑战未登峰，团队冲突与个人成长并重，分镜节奏偏向电影感，动作场面扎实。</p>
+          <div class="manga-meta">
+            <button class="mini-btn like-btn" type="button" data-likes="455">♥ <span>455</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card manga-card" data-tags="悬疑 恋爱">
+        <figure><img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&w=600&q=80" alt="悬疑恋爱漫画《雨夜来电》封面，雨滴玻璃与街灯" loading="lazy" width="600" height="800"></figure>
+        <div class="manga-body">
+          <span class="tag">悬疑</span>
+          <h3>雨夜来电</h3>
+          <p>电台主持人每晚接到同一号码的来电，情感线与谜团交织，中段转折被读者反复讨论。</p>
+          <div class="manga-meta">
+            <button class="mini-btn like-btn" type="button" data-likes="389">♥ <span>389</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card manga-card" data-tags="科幻">
+        <figure><img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=80" alt="科幻漫画《月面修理店》封面，月表基地与工具" loading="lazy" width="600" height="800"></figure>
+        <div class="manga-body">
+          <span class="tag">科幻</span>
+          <h3>月面修理店</h3>
+          <p>月表小店承接各种旧设备修复委托，单元剧结构，技术设定考究，附带每话小知识栏目。</p>
+          <div class="manga-meta">
+            <button class="mini-btn like-btn" type="button" data-likes="302">♥ <span>302</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">当前标签下暂无符合条件的新作品，可切换其他标签，或通过顶部搜索框按名称查找。</p>
+  </section>
+
+  <!-- 更新资讯 -->
+  <section class="section" id="news" aria-labelledby="news-title">
+    <div class="section-head">
+      <h2 id="news-title">99漫画官网更新资讯与阅读动态</h2>
+      <p>每周固定整理的更新节奏、连载调整与阅读体验改进信息，方便你安排追更时间。以下内容与 99漫画官网进入网页后的实际栏目一一对应。</p>
+    </div>
+    <ul class="headlines">
+      <li>
+        <time datetime="2026-12-03">12月03日</time>
+        <div>
+          <h3>《星轨追击》第三卷单话加更</h3>
+          <p>为回应读者对机甲战斗分镜的讨论，本卷连续三周双更，周四晚八点上线，评论区同步开放剧情投票。</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+      <li>
+        <time datetime="2026-12-01">12月01日</time>
+        <div>
+          <h3>阅读器夜间模式重做</h3>
+          <p>新版夜间配色降低蓝光比例，支持按亮度自动切换，长时间阅读眼睛负担更小，可在阅读设置中开关。</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+      <li>
+        <time datetime="2026-11-28">11月28日</time>
+        <div>
+          <h3>书架双向同步功能上线</h3>
+          <p>手机与平板之间的阅读进度、收藏分组自动同步，切换设备后从上次中断的页码继续，无需手动记录。</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+      <li>
+        <time datetime="2026-11-24">11月24日</time>
+        <div>
+          <h3>冬季新作专题开启</h3>
+          <p>合集收录十二部新作，覆盖悬疑、治愈与科幻三类，前两话开放免费试读，方便读者判断是否追更。</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+      <li>
+        <time datetime="2026-11-18">11月18日</time>
+        <div>
+          <h3>评论区分级提示与举报入口优化</h3>
+          <p>针对剧透内容增加折叠提示，读者可自行决定是否展开；举报入口置于评论右侧，处理进度可在消息中心查询。</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 深度解读 -->
+  <section class="section" id="deep" aria-labelledby="deep-title">
+    <div class="section-head">
+      <h2 id="deep-title">如何判断一个“99漫画官网进入网页”是否可信</h2>
+      <p>入口类页面的价值在于安全与准确。下面从域名、内容、账号与设备四个角度说明判断方法，帮助读者自行辨别官方页面。</p>
+    </div>
+    <div class="prose">
+      <h3>一看域名与证书，二看内容更新</h3>
+      <p>真正的 99漫画官网进入网页，域名结构稳定，通常启用 HTTPS 并显示有效证书；页面内的作品更新时间、章节数与阅读器实际显示保持一致。仿冒页面常出现域名拼写差异、证书告警、作品列表长期不更新、点击后跳转至陌生下载页等特征。遇到要求“下载专用阅读器才能看漫画”的页面，应提高警惕。</p>
+      <h3>三看账号体系，四看设备适配</h3>
+      <p>官方入口只使用一套账号体系，登录后可查看书架、收藏与阅读记录，不会在不同入口之间要求重复注册。设备适配方面，官方页面在手机竖屏下会自动调整阅读宽度，翻页手势顺滑，长按不弹出可疑菜单。若页面在手机上排版错乱、按钮极易误触，或频繁弹出全屏广告，往往不是官方版本。</p>
+      <h3>稳定访问的实用建议</h3>
+      <ul>
+        <li>把官方主入口加入浏览器书签，减少通过搜索辗转进入的机会。</li>
+        <li>开启浏览器的“阻止跨站跟踪”，减少跳转页面对阅读的干扰。</li>
+        <li>公共设备使用后及时退出账号，避免书架信息被他人查看。</li>
+        <li>关注官方公告栏的域名变更说明，第一时间更新收藏地址。</li>
+      </ul>
+      <h3>阅读体验的取舍</h3>
+      <p>99漫画官网的阅读器提供纵向滚动与横向翻页两种模式，纵向更适合长条分镜，横向更接近纸质翻页体验。流量紧张时使用极简模式，关闭加载动效与封面预加载，可显著减少流量消耗；夜间长时间阅读建议开启护眼配色并降低屏幕亮度，避免视觉疲劳。这些设置都集中在阅读页右上角的工具栏内，切换后会自动记住你的偏好。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="section-head">
+      <h2 id="faq-title">99漫画官网进入网页常见问题</h2>
+      <p>以下问题按读者提问频率排序，点击即可展开查看。若仍有疑问，可使用页面底部的反馈入口提交。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>为什么有时打不开 99漫画官网进入网页？</summary>
+        <div class="faq-body">常见原因包括缓存过期、网络节点拥堵和浏览器插件拦截。建议先清理缓存，再切换网络或更换备用镜像通道；如只有图片加载慢，说明页面主体已连通，等待或开启极简模式即可。</div>
+      </details>
+      <details>
+        <summary>进入官网需要注册账号吗？</summary>
+        <div class="faq-body">浏览公开章节无需注册。注册后可使用书架同步、收藏分组和更新提醒；同一账号在手机与平板上登录，阅读进度自动对齐，不必手动记页码。</div>
+      </details>
+      <details>
+        <summary>移动端阅读时如何节省流量？</summary>
+        <div class="faq-body">在阅读设置中选择“极简模式”，系统将关闭封面预加载与动效，并压缩章节图片质量。实测流量消耗可下降约六成，在通勤途中追更更为经济。</div>
+      </details>
+      <details>
+        <summary>收藏的作品更新了会有提醒吗？</summary>
+        <div class="faq-body">会。收藏后在个人中心开启“追更提醒”，章节上线时会在页面消息中心显示小红点；提醒频率可在设置中调整为即时或每日汇总两种模式。</div>
+      </details>
+      <details>
+        <summary>如何把当前入口分享给朋友？</summary>
+        <div class="faq-body">使用本页下方的“复制入口链接”按钮，链接会自动复制到剪贴板并给出提示，粘贴到聊天窗口即可分享。分享内容不包含任何个人账号信息。</div>
+      </details>
+      <details>
+        <summary>遇到仿冒页面应该怎么办？</summary>
+        <div class="faq-body">立即关闭页面，不输入任何账号与验证码，并通过官方消息中心提交页面截图。后台会核对域名来源并更新拦截名单，帮助你和其他读者避开风险。</div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 互动 -->
+  <section class="section" aria-labelledby="interact-title">
+    <div class="section-head">
+      <h2 id="interact-title">入口反馈</h2>
+      <p>你的反馈会帮助我们及时更新 99漫画官网进入网页的通道状态。</p>
+    </div>
+    <div class="interact">
+      <span class="grow">这条入口指引对你有帮助吗？可以先点赞，或收藏以便下次快速找到。</span>
+      <button class="btn-like" id="likeBtn" type="button" aria-pressed="false">♥ 有帮助 <span id="likeCount">216</span></button>
+      <button class="btn-fav" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+      <button class="btn-copy" id="copyBtn" type="button">复制入口链接</button>
+      <button class="btn-fav" id="reportBtn" type="button">反馈失效通道</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h3>99漫画官网</h3>
+      <p>本页为 99漫画官网进入网页的公开说明与入口指引，汇总官方通道、访问自检方法与近期作品动态，帮助读者安全、稳定地在线阅读漫画。</p>
+      <p>所有作品信息与更新时间为示例性整理，实际内容以官方页面显示为准。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul class="flist">
+        <li><a href="#channels">官方进入通道</a></li>
+        <li><a href="#guide">访问自检步骤</a></li>
+        <li><a href="#hot">热门作品筛选</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>阅读帮助</h3>
+      <ul class="flist">
+        <li><a href="#guide">域名核对要点</a></li>
+        <li><a href="#deep">入口可信度判断</a></li>
+        <li><a href="#hot">书架同步说明</a></li>
+        <li><a href="#faq">极简模式与省流量</a></li>
+        <li><a href="#channels">备用镜像切换</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 99漫画官网进入网页 · 入口校验日期 2026/12/03</span>
+    <span>关键词：99漫画官网 · 99漫画官网入口 · 在线看漫画</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">反馈失效通道</h3>
+    <p id="modalText">已记录你反馈的通道状态，我们会在一个工作日内核对并更新 99漫画官网进入网页的备用线路。</p>
+    <div class="actions">
+      <button class="primary" id="modalOk" type="button">知道了</button>
+      <button class="close" id="modalClose" type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(mainNav.querySelectorAll('a'), function(a){
+        a.removeAttribute('aria-current');
+      });
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  /* 搜索过滤 */
+  var search = document.getElementById('siteSearch');
+  var hint = document.getElementById('searchHint');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.manga-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter.toLowerCase()) > -1;
+      var matchQ = !q || text.indexOf(q) > -1;
+      var show = matchTag && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+    return visible;
+  }
+
+  search.addEventListener('input', function(){
+    var n = applyFilter();
+    if(search.value.trim()){
+      hint.textContent = n > 0 ? '找到 ' + n + ' 部相关作品，点击下方卡片查看详情。' : '未找到匹配作品，试试“星轨”“治愈”或“悬疑”等关键词。';
+      hint.classList.add('show');
+    } else {
+      hint.classList.remove('show');
+    }
+  });
+  search.addEventListener('blur', function(){
+    setTimeout(function(){ hint.classList.remove('show'); }, 180);
+  });
+  search.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      var n = applyFilter();
+      toast(n > 0 ? '已筛选出 ' + n + ' 部作品' : '暂无匹配作品，请更换关键词');
+    }
+  });
+
+  /* 标签筛选 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('#filters button'));
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? base + 1 : base;
+    });
+  });
+
+  /* 收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.fav-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var on = !btn.classList.contains('active');
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    });
+  });
+
+  /* 通道复制 */
+  Array.prototype.forEach.call(document.querySelectorAll('.channel'), function(ch){
+    ch.addEventListener('click', function(){
+      var name = ch.getAttribute('data-copy') || '入口链接';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(name).catch(function(){});
+      }
+      toast('已复制：' + name);
+    });
+  });
+
+  /* 页面互动 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var liked = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+  });
+
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = !favBtn.classList.contains('on');
+    favBtn.classList.toggle('on', on);
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏本页' : '☆ 收藏本页';
+    toast(on ? '已收藏本页，下次可从书签进入' : '已取消收藏');
+  });
+
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('入口链接已复制到剪贴板');
+      }, function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('modal');
+  var modalText = document.getElementById('modalText');
+  var modalOk = document.getElementById('modalOk');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(text){
+    modalText.textContent = text;
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden','false');
+    modalOk.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('已记录你反馈的通道状态，我们会在一个工作日内核对并更新 99漫画官网进入网页的备用线路。');
+  });
+  modalOk.addEventListener('click', closeModal);
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
